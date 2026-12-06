@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+# SPDX-License-Identifier: MIT
+site_name: Practical Discourse
+site_description: An independent guide to running a Discourse forum.
+site_author: Koloki Ltd
+copyright: Copyright &copy; 2026 Marcus Baw and Koloki Ltd. Original writing licensed under CC BY-SA 4.0.
+theme:
+  variant: modern
+  language: en
+  font: false
+nav:
+  - Start here: index.md
+  - Make a category private to a group: make-a-category-private-to-a-group.md
