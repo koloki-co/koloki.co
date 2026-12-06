@@ -8,6 +8,37 @@ theme:
   variant: modern
   language: en
   font: false
+  custom_dir: overrides
+  logo: assets/koloki-favicon.svg
+  favicon: assets/koloki-favicon.svg
+  features:
+    - navigation.footer
+    - toc.follow
+  palette:
+    - media: '(prefers-color-scheme)'
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: '(prefers-color-scheme: light)'
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: '(prefers-color-scheme: dark)'
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Use system colour preference
+extra_css:
+  - stylesheets/extra.css
+plugins:
+  - search
+  - git-revision-date-localized:
+      type: iso_date
 nav:
   - Start here: index.md
   - Make a category private to a group: make-a-category-private-to-a-group.md

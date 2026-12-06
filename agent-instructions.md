@@ -2,12 +2,13 @@
 
 Practical Discourse is an independent, task-based guide for forum operators. The first version is a local preview, not a public service or a mirror of Discourse Meta.
 
-Read the [README](README.md), [recipe standard](spec/recipe-standard.md), [roadmap](roadmap.md) and [house style](https://github.com/pacharanero/house-style) before editing.
+Read the [README](README.md), [recipe standard](spec/recipe-standard.md), [Demo authoring workflow](spec/demo-authoring.md), [roadmap](roadmap.md) and [house style](https://github.com/pacharanero/house-style) before editing.
 
 - Keep draft and verified recipes clearly distinct. Never infer a successful test from a build, screenshot or administrator's view alone.
-- Use fictional examples and a disposable forum. Never use real member data, production credentials or client exports. Cite official reference material rather than reproducing it.
-- Preview with `s/docs`. Before committing, run `s/check-docs-nav`, `.venv/bin/zensical build --clean --strict`, `reuse lint`, `zizmor --offline --strict-collection .` and `git diff --check`. CI repeats the build, nav and licence checks and audits workflows with online checks enabled.
-- Commit validated changes locally to `main`. Ask before creating a remote, pushing, enabling Pages, contacting people, posting a video or changing any live forum. Use Solo branch protection when a remote is approved, and review the tier before deployment or opening contributions.
+- Koloki Demo (`https://demo.koloki.co`, `dsc` alias `koloki-demo`) is authorised for tutorial admin operations. Use dedicated fictional fixtures and clean up changes; never use real member data, production credentials or client exports. Ask before touching another live forum. Cite official references rather than reproducing them.
+- Humans choose the tutorial and presentation. Once chosen, the agent researches, runs and verifies the walkthrough, captures and checks its own screenshots, writes the page and cleans up. Stop if the required access or safe rollback is missing.
+- Preview with `s/docs`. Before committing, run `s/check-docs-nav`, `.venv/bin/zensical build --clean --strict`, `.venv/bin/python -B -m unittest discover -s authoring -p '*_test.py'`, `reuse lint`, `zizmor --offline --strict-collection .` and `git diff --check`. CI repeats these checks and audits workflows with online checks enabled.
+- Commit validated changes locally to `main`. Ask before creating a remote, pushing, enabling Pages or contacting people. Use Solo branch protection when a remote is approved, and review the tier before deployment or opening contributions.
 
 ## Publicity
 

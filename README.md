@@ -18,8 +18,12 @@ s/docs
 
 Start with the [reader's home page](docs/index.md), the [roadmap](roadmap.md) and the [recipe standard](spec/recipe-standard.md). Use original examples and test them on a disposable forum. Do not copy client material or Meta articles into the repo.
 
+For agent-led walkthroughs, use Koloki's [Discourse CLI (`dsc`)](https://dsc.koloki.co/) for version and admin/API checks, and `s/demo` for browser inspection and screenshot capture on [Koloki Demo](https://demo.koloki.co/). See the [Demo authoring workflow](spec/demo-authoring.md) for setup, access and evidence requirements. Neither tool is required to build the docs.
+
 Zensical 0.1.5 is the only direct build dependency. It provides navigation, search and local preview from Markdown. The build uses the [official PyPI release](https://pypi.org/project/zensical/0.1.5/) and a hashed lock. Markdown remains portable if the generator changes. After reviewing an update in `requirements.in`, regenerate with `uv pip compile --generate-hashes --universal --python-version 3.13 --no-header requirements.in -o requirements.txt` and rerun the checks.
+
+The site follows [dsc](https://dsc.koloki.co/) for reading navigation, [clincalc](https://ohtf.github.io/clincalc/) for system, light and dark modes, and RCPCH's growth chart docs for Git-derived edit dates. Koloki's original SVG marks stay on light backgrounds in both themes.
 
 ## Licence
 
-Original writing is [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt); scripts and build configuration are [MIT](LICENSES/MIT.txt). Copyright Marcus Baw and Koloki Ltd. Links to upstream material do not change its licence. This project is not affiliated with Discourse's publisher.
+Original writing is [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt); scripts and build configuration are [MIT](LICENSES/MIT.txt). Copyright Marcus Baw and Koloki Ltd. The [Koloki logo and favicon](LICENSES/LicenseRef-Koloki-Brand.txt) retain separate terms. Links to upstream material do not change its licence. This project is not affiliated with Discourse's publisher.

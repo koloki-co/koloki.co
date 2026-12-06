@@ -10,6 +10,7 @@ __pycache__/
 /.claude/
 /.playwright-mcp/
 /.playwright/
+/.impeccable/
 /playwright-report/
 /blob-report/
 /test-results/

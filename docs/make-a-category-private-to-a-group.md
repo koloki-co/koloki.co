@@ -4,6 +4,8 @@ Create a category where members of a named group can read, reply and start topic
 
 **Status:** Draft. Source-checked on 6 December 2026; the procedure has not yet been replayed on a recorded Discourse build. Try it on a disposable forum, not with real private content.
 
+**Targets Discourse:** `2026.12.0-latest`. This is the intended version, not a verification result.
+
 **Who can do this:** A forum administrator. This guide covers a new top-level category on an already-running forum. It does not cover making previously public material confidential or changing permissions on subcategories.
 
 ## Prepare the group

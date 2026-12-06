@@ -1,0 +1,7 @@
+{# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+   SPDX-License-Identifier: MIT #}
+{% if page.meta and page.meta.git_revision_date_localized %}
+  <aside class="md-source-file">
+    Page last edited: {{ page.meta.git_revision_date_localized }}
+  </aside>
+{% endif %}
