@@ -1,13 +1,17 @@
-# Start here
+# Your Discourse forum is up. What now?
 
-Practical Discourse helps you make a change to your forum and check that it worked. It's an independent guide from Koloki Ltd for people administering an already-running Discourse forum.
+Getting Discourse running is just the start, whether you installed it yourself or someone hosts it for you. Open the admin settings for the first time and there's a lot to take in. What do you need to sort out before you invite people in? What can wait?
 
-## Try a task
+Practical Discourse is a free guide from Koloki for that stage. We're putting together a path through the first decisions you'll face. We'll explain why each one matters and show you how to check that your changes did what you wanted.
 
-[Make a category private to a group](make-a-category-private-to-a-group.md). Set up a space that a named group can use and verify that someone outside the group cannot open it. This first recipe is a draft for a disposable forum.
+## Start with your members
 
-## Check which instructions apply
+Think about someone arriving on their first day. How will they join? What should they be able to see? Where should they start a conversation? Those questions give you a better place to start than the full list of site settings.
 
-Find the Discourse version on the admin dashboard. Note who hosts the forum and which controls you can access. If your dashboard only gives a `-latest` version and the exact build matters, ask your host for the commit. If the labels on your screen differ, check the guide's applicability before changing settings on a live site.
+## A guide you can try now
 
-Use a **setting** when Discourse already does what you want. A **theme component** is usually for changing the interface, not enforcing who can read content. A **plugin** can change what the server does and may need your hosting provider to install or enable it. Check [Discourse Meta](https://meta.discourse.org/c/documentation/10) for the official reference and hosting-specific instructions.
+If you need a space for a particular group, try [making a category private to that group](make-a-category-private-to-a-group.md). The guide shows how to check that people outside the group can't see it. It's still a draft, so try it on a test forum. Check the guide's target version against the version on your admin dashboard before following it.
+
+## As the guides grow
+
+Over time, we'd like this to become a searchable reference for all of Discourse's features. For now, we're focusing on what a new forum admin needs first. If you need help with something we haven't covered yet, see the [official documentation on Discourse Meta](https://meta.discourse.org/c/documentation/10).
