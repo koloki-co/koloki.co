@@ -42,3 +42,4 @@ plugins:
 nav:
   - Start here: index.md
   - Make a category private to a group: make-a-category-private-to-a-group.md
+  - How Discourse AI fits together: how-discourse-ai-fits-together.md
