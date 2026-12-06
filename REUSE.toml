@@ -13,6 +13,6 @@ SPDX-FileCopyrightText = "2026 Marcus Baw and Koloki Ltd"
 SPDX-License-Identifier = "MIT"
 
 [[annotations]]
-path = ["docs/assets/koloki-logo.svg", "docs/assets/koloki-favicon.svg"]
+path = ["docs/assets/koloki-logo.svg", "docs/assets/koloki-logo-dark.svg", "docs/assets/koloki-favicon.svg"]
 SPDX-FileCopyrightText = "2026 Koloki Ltd"
 SPDX-License-Identifier = "LicenseRef-Koloki-Brand"

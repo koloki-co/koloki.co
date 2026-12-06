@@ -1,8 +1,7 @@
 /* SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
    SPDX-License-Identifier: MIT */
 
-/* Koloki's original blue and teal mark needs a light ground. Use darker
-   variants for readable links on light surfaces, lighter ones on dark. */
+/* Use darker brand colours for links on light surfaces, lighter ones on dark. */
 [data-md-color-scheme="default"] {
   --md-primary-fg-color: #f4f9f9;
   --md-primary-bg-color: #334a4f;
@@ -33,10 +32,17 @@
 }
 
 .pd-footer__logo {
-  background: #f4f9f9;
-  border-radius: 4px;
   display: block;
   line-height: 0;
+}
+
+.pd-footer__logo-dark,
+[data-md-color-scheme="slate"] .pd-footer__logo-light {
+  display: none;
+}
+
+[data-md-color-scheme="slate"] .pd-footer__logo-dark {
+  display: inline-block;
 }
 
 .pd-footer p {
