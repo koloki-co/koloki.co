@@ -22,7 +22,7 @@ For agent-led walkthroughs, use Koloki's [Discourse CLI (`dsc`)](https://dsc.kol
 
 Zensical 0.1.5 is the only direct build dependency. It provides navigation, search and local preview from Markdown. The build uses the [official PyPI release](https://pypi.org/project/zensical/0.1.5/) and a hashed lock. Markdown remains portable if the generator changes. After reviewing an update in `requirements.in`, regenerate with `uv pip compile --generate-hashes --universal --python-version 3.13 --no-header requirements.in -o requirements.txt` and rerun the checks.
 
-The site follows [dsc](https://dsc.koloki.co/) for reading navigation, [clincalc](https://ohtf.github.io/clincalc/) for system, light and dark modes, and RCPCH's growth chart docs for Git-derived edit dates. The footer uses Koloki's approved light and dark SVGs from the designer repository. The header keeps the compact Koloki mark on a light background in both themes.
+The site follows [dsc](https://dsc.koloki.co/) for reading navigation, [clincalc](https://ohtf.github.io/clincalc/) for system, light and dark modes, and RCPCH's growth chart docs for Git-derived edit dates. The footer uses Koloki's approved light and dark SVGs from the designer repository. The header places the transparent Koloki mark on a teal background in both themes.
 
 ## Licence
 

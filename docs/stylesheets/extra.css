@@ -3,6 +3,7 @@
 
 /* Use darker brand colours for links on light surfaces, lighter ones on dark. */
 [data-md-color-scheme="default"] {
+  --pd-header-background: #e2f2f3;
   --md-primary-fg-color: #f4f9f9;
   --md-primary-bg-color: #334a4f;
   --md-accent-fg-color: #066b7d;
@@ -11,6 +12,7 @@
 }
 
 [data-md-color-scheme="slate"] {
+  --pd-header-background: #19363b;
   --md-hue: 194;
   --md-primary-fg-color: #19262a;
   --md-primary-bg-color: #e2eeef;
@@ -19,9 +21,8 @@
   --md-typeset-a-color: #86d8e8;
 }
 
-.md-header__button.md-logo img {
-  background: #f4f9f9;
-  border-radius: 4px;
+.md-header {
+  background-color: var(--pd-header-background);
 }
 
 .pd-footer {
