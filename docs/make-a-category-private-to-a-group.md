@@ -8,13 +8,22 @@ Create a category where members of a named group can read, reply and start topic
 
 **Who can do this:** A forum administrator. This guide covers a new top-level category on an already-running forum. It does not cover making previously public material confidential or changing permissions on subcategories.
 
+The navigation screenshots are from Koloki Demo, running `2026.12.0-latest` (commit `567de4f2`). They show where to start; they don't show the admin forms or verify the permissions.
+
 ## Prepare the group
 
-Open **Groups** (or visit `/g` on your forum). Create a group such as `event-organisers`, or use an existing group whose membership you control. Check that users cannot join it without approval. Add an ordinary test member to the group and keep a second ordinary test account outside it. Neither account should have staff privileges.
+Open **Groups** (look under **More** in the sidebar, or visit `/g` on your forum).
+
+![The Groups link in the sidebar’s More menu.](assets/private-category/groups-menu.png)
+
+Create a group such as `event-organisers`, or use an existing group whose membership you control. Check that users cannot join it without approval. Add an ordinary test member to the group and keep a second ordinary test account outside it. Neither account should have staff privileges.
 
 ## Create the category
 
 1. Open **Categories** and choose **New Category**. Give it a test name such as **Organiser test area**. Leave its parent blank.
+
+    ![The Categories tab is selected, next to Latest and Hot.](assets/private-category/categories-tab.png)
+
 2. If the form shows **Public** and **Private**, select **Private** and choose `event-organisers`. If your form instead has a **Security** tab, add `event-organisers` with **See**, **Reply** and **Create**, then remove `everyone`. If you do not see those controls, look under **Advanced settings**. Do not add another broad group such as a trust-level group to make the category show up.
 3. Save. Reopen the category editor and confirm the permission list contains only the intended group and any explicitly authorised exceptions. Administrators retain access separately. If the list does not match what you intended, stop before posting any real content.
 
