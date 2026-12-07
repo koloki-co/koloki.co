@@ -1,0 +1,195 @@
+/* SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+   SPDX-License-Identifier: MIT */
+
+[data-md-color-scheme="default"] {
+  --pd-forum-link: #823622;
+  --pd-forum-border: #547278;
+  --pd-forum-button-bg: #245760;
+  --pd-forum-button-text: #fff;
+}
+
+[data-md-color-scheme="slate"] {
+  --pd-forum-link: #ffbd9e;
+  --pd-forum-border: #86a9ad;
+  --pd-forum-button-bg: #a0dbd8;
+  --pd-forum-button-text: #143235;
+}
+
+.md-typeset a.pd-forum-link,
+.md-typeset a.pd-forum-link:hover {
+  color: var(--pd-forum-link);
+  overflow-wrap: anywhere;
+  text-decoration: underline dashed;
+  text-underline-offset: 0.17em;
+}
+
+.md-typeset a.pd-forum-link code {
+  color: inherit;
+}
+
+.pd-forum {
+  flex: none;
+  font-size: 0.7rem;
+}
+
+.pd-forum summary {
+  align-items: center;
+  cursor: pointer;
+  display: flex;
+  gap: 0.3rem;
+  list-style: none;
+  min-height: 2.2rem;
+  padding-inline: 0.35rem;
+  white-space: nowrap;
+}
+
+.pd-forum summary::-webkit-details-marker {
+  display: none;
+}
+
+.pd-forum summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.pd-forum svg {
+  display: block;
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
+.pd-forum__host {
+  font-weight: 600;
+  max-width: 8rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pd-forum__check,
+.pd-forum__icon {
+  display: none;
+}
+
+.pd-forum__panel {
+  background-color: var(--md-default-bg-color);
+  border: 1px solid var(--pd-forum-border);
+  border-radius: 0.35rem;
+  box-shadow: 0 0.3rem 1rem #0003;
+  box-sizing: border-box;
+  color: var(--md-default-fg-color);
+  inset-block-start: calc(100% + 0.35rem);
+  inset-inline-end: 0.8rem;
+  max-block-size: calc(100dvh - 3.5rem);
+  overflow: auto;
+  padding: 0.85rem;
+  position: absolute;
+  width: min(20rem, calc(100% - 1.6rem));
+}
+
+.pd-forum__panel label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.pd-forum__panel p {
+  line-height: 1.45;
+  margin: 0.25rem 0 0.6rem;
+}
+
+.pd-forum__panel input {
+  background-color: var(--md-default-bg-color);
+  border: 1px solid var(--pd-forum-border);
+  border-radius: 0.2rem;
+  box-sizing: border-box;
+  color: inherit;
+  font-size: max(16px, 0.8rem);
+  min-height: 2.2rem;
+  padding-inline: 0.45rem;
+  width: 100%;
+}
+
+.pd-forum__panel input::placeholder {
+  color: var(--md-default-fg-color--light);
+}
+
+.pd-forum__panel input[aria-invalid="true"] {
+  border-color: var(--pd-forum-link);
+}
+
+.pd-forum__panel [role="status"] {
+  color: var(--pd-forum-link);
+  margin-block: 0.4rem 0;
+}
+
+.pd-forum__panel [role="status"]:empty {
+  margin: 0;
+}
+
+.pd-forum__actions {
+  display: flex;
+  gap: 0.45rem;
+  margin-top: 0.65rem;
+}
+
+.pd-forum__actions button {
+  border: 1px solid var(--pd-forum-border);
+  border-radius: 0.2rem;
+  cursor: pointer;
+  min-height: 2.2rem;
+  padding-inline: 0.6rem;
+}
+
+.pd-forum__actions button[type="submit"] {
+  background-color: var(--pd-forum-button-bg);
+  border-color: transparent;
+  color: var(--pd-forum-button-text);
+}
+
+.pd-forum__actions button:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+@media (max-width: 76em) {
+  .pd-forum__host,
+  .pd-forum:has(.pd-forum__check:not([hidden])) .pd-forum__chevron {
+    display: none;
+  }
+
+  .pd-forum__check:not([hidden]) {
+    display: block;
+  }
+}
+
+@media (min-width: 76.01em) {
+  .pd-forum {
+    position: relative;
+  }
+
+  .pd-forum__panel {
+    inset-inline-end: 0;
+    width: 20rem;
+  }
+}
+
+@media (max-width: 35em) {
+  .md-header__title {
+    font-size: 0.8rem;
+  }
+
+  .pd-forum summary {
+    justify-content: center;
+    min-width: 2.2rem;
+  }
+
+  .pd-forum__label,
+  .pd-forum__chevron,
+  .pd-forum:has(.pd-forum__check:not([hidden])) .pd-forum__icon {
+    display: none;
+  }
+
+  .pd-forum__icon {
+    display: block;
+  }
+}

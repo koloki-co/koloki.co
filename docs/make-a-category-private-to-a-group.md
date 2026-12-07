@@ -12,7 +12,7 @@ The navigation screenshots are from Koloki Demo, running `2026.12.0-latest` (com
 
 ## Prepare the group
 
-Open **Groups** (look under **More** in the sidebar, or visit `/g` on your forum).
+Open **Groups** (look under **More** in the sidebar, or visit <code data-forum-path>/g</code> on your forum).
 
 ![The Groups link in the sidebar’s More menu.](assets/private-category/groups-menu.png)
 
@@ -20,7 +20,7 @@ Create a group such as `event-organisers`, or use an existing group whose member
 
 ## Create the category
 
-1. Open **Categories** and choose **New Category**. Give it a test name such as **Organiser test area**. Leave its parent blank.
+1. Open **Categories** (<code data-forum-path>/categories</code>) and choose **New Category**. Give it a test name such as **Organiser test area**. Leave its parent blank.
 
     ![The Categories tab is selected, next to Latest and Hot.](assets/private-category/categories-tab.png)
 

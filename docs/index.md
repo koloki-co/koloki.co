@@ -10,6 +10,8 @@ Think about someone arriving on their first day. How will they join? What should
 
 ## A guide you can try now
 
+Set **Your forum** in the header (the link icon on mobile) to open marked links directly on your site. Until you set it, the guides show forum paths you can copy.
+
 If you need a space for a particular group, try [making a category private to that group](make-a-category-private-to-a-group.md). The guide shows how to check that people outside the group can't see it. It's still a draft, so try it on a test forum. Check the guide's target version against the version on your admin dashboard before following it.
 
 ## As the guides grow

@@ -35,6 +35,9 @@ theme:
         name: Use system colour preference
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/forum-links.css
+extra_javascript:
+  - javascripts/forum-links.js
 plugins:
   - search
   - git-revision-date-localized:

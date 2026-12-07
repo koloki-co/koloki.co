@@ -10,10 +10,10 @@ Discourse AI adds topic summaries, writing help, AI answers in search, a chatbot
 
 ## The five parts
 
-- **LLM:** one connection to one model at an AI provider, such as Anthropic, OpenAI, Google or OpenRouter. It records the provider and model, the address requests go to, and how much text the model can take in and send back. Discourse includes presets for current models, so you rarely type these details yourself. LLMs are listed at `/admin/plugins/discourse-ai/ai-llms`.
-- **AI Secret:** a provider's API key, stored once under a name, so several LLMs can share one key. Secrets are at `/admin/plugins/discourse-ai/ai-secrets`.
-- **Agent:** a set of instructions for the AI (its system prompt), an LLM, optional tools such as forum search, optional uploaded documents, and the groups allowed to use it. Every AI feature runs through an agent. Discourse includes built-in agents for its features; Koloki Demo listed 44. Agents are at `/admin/plugins/discourse-ai/ai-agents`.
-- **Module and feature:** a module is one area, such as summarisation or the AI helper, and one site setting switches it on. Each module has one or more features, and some features also have a setting of their own. The Features page, at `/admin/plugins/discourse-ai/ai-features`, lists them all.
+- **LLM:** one connection to one model at an AI provider, such as Anthropic, OpenAI, Google or OpenRouter. It records the provider and model, the address requests go to, and how much text the model can take in and send back. Discourse includes presets for current models, so you rarely type these details yourself. LLMs are listed at <code data-forum-path>/admin/plugins/discourse-ai/ai-llms</code>.
+- **AI Secret:** a provider's API key, stored once under a name, so several LLMs can share one key. Secrets are at <code data-forum-path>/admin/plugins/discourse-ai/ai-secrets</code>.
+- **Agent:** a set of instructions for the AI (its system prompt), an LLM, optional tools such as forum search, optional uploaded documents, and the groups allowed to use it. Every AI feature runs through an agent. Discourse includes built-in agents for its features; Koloki Demo listed 44. Agents are at <code data-forum-path>/admin/plugins/discourse-ai/ai-agents</code>.
+- **Module and feature:** a module is one area, such as summarisation or the AI helper, and one site setting switches it on. Each module has one or more features, and some features also have a setting of their own. The Features page, at <code data-forum-path>/admin/plugins/discourse-ai/ai-features</code>, lists them all.
 - **Default LLM:** the site setting `ai_default_llm_model`, which names the LLM an agent uses when it has none of its own.
 
 ### Agents used to be called personas
@@ -45,7 +45,7 @@ The Features page is built from an admin API that reports each feature's own sta
 | Writing help in the composer: proofreading, title suggestions, explanations, translation | `ai_helper` | `ai_helper_enabled` |
 | AI answers in search ("Ask AI") | `search` | `ai_ask_ai_enabled` |
 | A chatbot members can talk to | `bot` | `ai_bot_enabled`, plus at least one agent that can chat |
-| Checking new posts for spam | `spam` | the spam settings at `/admin/plugins/discourse-ai/ai-spam`, which choose an LLM and switch on `ai_spam_detection_enabled` |
+| Checking new posts for spam | `spam` | the spam settings at <code data-forum-path>/admin/plugins/discourse-ai/ai-spam</code>, which choose an LLM and switch on `ai_spam_detection_enabled` |
 | Related topics and searching by meaning | `embeddings` | `ai_embeddings_enabled`, after choosing an embedding model |
 | Automatic translation of posts | `translation` | `ai_translation_enabled`, after setting `content_localization_supported_locales` |
 

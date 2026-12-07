@@ -24,6 +24,8 @@ Zensical 0.1.5 is the only direct build dependency. It provides navigation, sear
 
 The site follows [dsc](https://dsc.koloki.co/) for reading navigation, [clincalc](https://ohtf.github.io/clincalc/) for system, light and dark modes, and RCPCH's growth chart docs for Git-derived edit dates. The footer uses Koloki's approved light and dark SVGs from the designer repository. The header places the transparent Koloki mark on a teal background in both themes.
 
+After building the site, run `.venv/bin/python -B -m unittest discover -s tests` to check **Your forum** with the [local Playwright setup](spec/demo-authoring.md#tools). These tests serve the built site locally and do not contact a Discourse instance.
+
 ## Licence
 
 Original writing is [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt); scripts and build configuration are [MIT](LICENSES/MIT.txt). Copyright Marcus Baw and Koloki Ltd. The [Koloki logo and favicon](LICENSES/LicenseRef-Koloki-Brand.txt) retain separate terms. Links to upstream material do not change its licence. This project is not affiliated with Discourse's publisher.
