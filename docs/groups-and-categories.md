@@ -8,7 +8,11 @@
 
 In WhatsApp, a group is both a list of members and the chat those members share. In Discourse, those are separate decisions. Put the people in a **group** and the discussions in a **category**. Creating a group doesn't create a category for it, and creating a category doesn't create a matching group.
 
+![In Discourse, the Organisers group contains people. Category permissions let them see, reply to and create topics in Event planning, a separate category.](assets/groups-and-categories.svg){ .pd-concept-diagram }
+
 That separation means the same group can have access to several categories. A category can also give different groups different access. You don't need to copy a membership list each time you create a place to talk.
+
+Use those words in your welcome topic and when helping members: “Post in the **Event planning category**” and “Ask to join the **Organisers group**.” One tells people where to go; the other tells them how to get access.
 
 ## How category permissions work
 

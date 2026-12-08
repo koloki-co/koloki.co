@@ -25,6 +25,14 @@
   background-color: var(--pd-header-background);
 }
 
+.pd-concept-diagram {
+  color-scheme: light;
+}
+
+[data-md-color-scheme="slate"] .pd-concept-diagram {
+  color-scheme: dark;
+}
+
 .pd-footer {
   align-items: flex-start;
   display: flex;
