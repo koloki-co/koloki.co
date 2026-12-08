@@ -8,8 +8,6 @@ Create a category where members of a named group can read, reply and start topic
 
 **Who can do this:** A forum administrator. This guide covers a new top-level category on an already-running forum. It does not cover making previously public material confidential or changing permissions on subcategories.
 
-The navigation screenshots are from Koloki Demo, running `2026.12.0-latest` (commit `567de4f2`). They show where to start; they don't show the admin forms or verify the permissions.
-
 ## Prepare the group
 
 Open **Groups** (look under **More** in the sidebar, or visit <code data-forum-path>/g</code> on your forum).
