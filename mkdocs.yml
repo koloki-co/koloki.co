@@ -44,5 +44,6 @@ plugins:
       type: iso_date
 nav:
   - Start here: index.md
+  - Groups and categories: groups-and-categories.md
   - Make a category private to a group: make-a-category-private-to-a-group.md
   - How Discourse AI fits together: how-discourse-ai-fits-together.md

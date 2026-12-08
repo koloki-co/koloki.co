@@ -8,6 +8,8 @@ Create a category where members of a named group can read, reply and start topic
 
 **Who can do this:** A forum administrator. This guide covers a new top-level category on an already-running forum. It does not cover making previously public material confidential or changing permissions on subcategories.
 
+New to Discourse? Start with [Groups and categories](groups-and-categories.md) to see how group membership and category permissions work together.
+
 ## Prepare the group
 
 Open **Groups** (look under **More** in the sidebar, or visit <code data-forum-path>/g</code> on your forum).

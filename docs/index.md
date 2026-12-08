@@ -8,6 +8,8 @@ Practical Discourse is a free guide from Koloki for that stage. We're putting to
 
 Think about someone arriving on their first day. How will they join? What should they be able to see? Where should they start a conversation? Those questions give you a better place to start than the full list of site settings.
 
+First, learn how [groups and categories](groups-and-categories.md) fit together. Discourse separates who the people are from where their discussions happen. That makes it easier to plan who should have access before you create anything.
+
 ## A guide you can try now
 
 Set **Your forum** in the header (the link icon on mobile) to open marked links directly on your site. Until you set it, the guides show forum paths you can copy.
