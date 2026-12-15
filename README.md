@@ -14,6 +14,8 @@ s/docs
 
 `s/docs` opens a local preview on the first free port in 8000–8030. Use `s/docs --no-open` to keep it in the terminal. Run `s/check-docs-nav` and `.venv/bin/zensical build --clean --strict` before sharing a draft.
 
+For reader testing, run `s/docs --no-open -a localhost:8017` and open the [walkthroughs on the local home page](http://localhost:8017/#walkthroughs-to-try-on-a-test-forum). Use a disposable Discourse forum with a test administrator and an ordinary test member, not a live community.
+
 ## Verify the private-category recipe
 
 After the quick start, install the authoring tools and run the rehearsal:

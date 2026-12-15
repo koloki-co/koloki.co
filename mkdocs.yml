@@ -46,4 +46,7 @@ nav:
   - Start here: index.md
   - Groups and categories: groups-and-categories.md
   - Make a category private to a group: make-a-category-private-to-a-group.md
+  - Pin a welcome topic: pin-a-welcome-topic.md
+  - Add a category topic template: add-a-category-topic-template.md
+  - Move a topic to another category: move-a-topic-to-another-category.md
   - How Discourse AI fits together: how-discourse-ai-fits-together.md

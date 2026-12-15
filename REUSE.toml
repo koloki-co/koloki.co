@@ -3,7 +3,7 @@
 version = 1
 
 [[annotations]]
-path = ["*.md", "docs/**.md", "spec/**.md", "s/README.md", "docs/assets/private-category/*.png"]
+path = ["*.md", "docs/**.md", "spec/**.md", "s/README.md", "docs/assets/private-category/*.png", "docs/assets/walkthroughs/*.png"]
 SPDX-FileCopyrightText = "2026 Marcus Baw and Koloki Ltd"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 

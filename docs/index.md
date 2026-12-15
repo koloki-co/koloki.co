@@ -10,11 +10,14 @@ Think about someone arriving on their first day. How will they join? What should
 
 First, learn how [groups and categories](groups-and-categories.md) fit together. Discourse separates who the people are from where their discussions happen. That makes it easier to plan who should have access before you create anything.
 
-## A guide you can try now
+## Walkthroughs to try on a test forum
 
 Set **Your forum** in the header (the link icon on mobile) to open marked links directly on your site. Until you set it, the guides show forum paths you can copy.
 
-If you need a space for a particular group, try [making a category private to that group](make-a-category-private-to-a-group.md). The guide shows how to check that people outside the group can't see it. Try it on a test forum and check the guide's target version against the version on your admin dashboard.
+- [Make a category private to a group](make-a-category-private-to-a-group.md) and check that people outside the group can't open it.
+- [Pin a welcome topic](pin-a-welcome-topic.md) so new members know where to begin.
+- [Add a category topic template](add-a-category-topic-template.md) to give members prompts for what to include in a new topic.
+- [Move a topic to another category](move-a-topic-to-another-category.md) without losing the discussion or changing who can read it.
 
 ## As the guides grow
 
