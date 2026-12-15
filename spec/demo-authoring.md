@@ -21,7 +21,7 @@ The capture prints a local path under `.private/captures/`. Its adjacent `captur
 
 ## Scope and sessions
 
-The only authorised target is `https://demo.koloki.co` (`koloki-demo`). Use dedicated Demo credentials and only fictional users and content. The capture tool checks that the `dsc` alias resolves to this site. Its browser request filters are guardrails for trusted scripts, not a network sandbox. Do not follow off-site links, use arbitrary URLs, enable integrations, send real email, or touch another forum.
+The only authorised remote target is `https://demo.koloki.co` (`koloki-demo`). Use dedicated Demo credentials and only fictional users and content. `s/demo` checks that the `dsc` alias resolves to this site. Its browser request filters are guardrails for trusted scripts, not a network sandbox. Do not follow off-site links, use arbitrary URLs, enable integrations, send real email, or touch another forum.
 
 Anonymous sessions need no setup. For signed-in runs, provision dedicated accounts `pd-admin`, `pd-member` and `pd-non-member` and save Demo-only [Playwright storage state](https://playwright.dev/python/docs/auth) as `.private/demo-auth/admin.json`, `member.json` and `non-member.json`. Keep that directory owner-only and each file mode `0600` or stricter. Never copy a personal session, check in state or turn on browser tracing for an authenticated run. The helper rejects an expired session, a username mismatch or an ordinary role with staff privileges. The scenario still has to create and assert any group membership that the walkthrough needs.
 
@@ -32,4 +32,12 @@ Anonymous sessions need no setup. For signed-in runs, provision dedicated accoun
 3. Check the actual outcome in the necessary roles, not just in the admin view. Save the exact build and assertion results separately from the screenshots. On failure, clean up, record what failed and keep the page a draft.
 4. Inspect each staged image. Crop to the relevant interface, exclude identities and secrets, and copy only publication-ready screenshots to `docs/assets/`. Add meaningful alt text, preview the page and run the repo checks. Verify that cleanup restored the baseline or removed run-owned fixtures.
 
-The anonymous browser and capture path is working. Provisioning and refreshing the dedicated signed-in sessions, and replaying the first selected walkthrough with end-to-end verification and cleanup, are still open in the [roadmap](../roadmap.md).
+Anonymous capture works on Koloki Demo. Provisioning and refreshing its dedicated signed-in sessions is still open in the [roadmap](../roadmap.md).
+
+## Local private-category rehearsal
+
+Start with the [README](../README.md#verify-the-private-category-recipe). `s/verify-private-category` only uses Docker via `/var/run/docker.sock` and binds the lab to `127.0.0.1:18765`. It uses the prebuilt Discourse image pinned by ID in `authoring/private_category.py`; it neither builds nor pulls an image. The image runs the same Discourse core commit as Koloki Demo, with a new database and no copy of the Demo site settings or data. On a machine without that image, this run is not yet portable; building the lab from scratch is tracked separately.
+
+The runner creates fresh fictional accounts with an in-memory password, with outgoing email disabled. It uses the UI to create the group and category, reopens the category to check its saved visibility, then exercises the member, non-member and signed-out views. The runner removes its topic, category and group and checks they are no longer active. Docker discards the container and its database even if a check fails. A `verification.json` is written only after the checks and cleanup succeed. Review the staged screenshots before copying anything into the site.
+
+If Docker reports that the image is missing, stop rather than using an unpinned build. If the port or container name is in use, identify what owns it before stopping anything; do not stop another project's container. The browser run can take a few minutes, including Discourse's normal posting delay.
