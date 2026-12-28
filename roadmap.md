@@ -23,3 +23,11 @@ Legend: [x] done, [~] in progress, [ ] not started.
   - Reader testing is pending for [Pin a welcome topic](docs/pin-a-welcome-topic.md), [Add a category topic template](docs/add-a-category-topic-template.md), and [Move a topic to another category](docs/move-a-topic-to-another-category.md). The pin and move rehearsals passed on the disposable forum. The template rehearsal reached the editor but did not verify saving or the member composer.
 - [ ] **R8 - Keep the docs current.** Review Discourse release notes for changes that affect published pages. Prioritise rechecking instructions where stale guidance could cause harm, and flag affected pages that cannot be checked promptly. Consider inviting community reports and pull requests that name the affected page and Discourse version, with Koloki reviewing changes before publication.
 - [ ] **R9 - Revisit versioned publishing if needed.** If Git history proves too hard for `stable` readers to use, evaluate [Zensical's versioning support with mike](https://zensical.org/docs/compatibility/mkdocs/mike/) for a limited set of snapshots rather than one site per release.
+
+## Guide backlog
+
+Check the current Discourse documentation and rehearse each task with fictional data before writing a walkthrough.
+
+- [ ] **R13 - Run a membership organisation on Discourse.**
+- [ ] **R14 - Back up a self-hosted Discourse to Amazon S3 and test a restore.**
+- [ ] **R15 - Expand the written guides for new forum administrators.**
