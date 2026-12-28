@@ -31,3 +31,40 @@ Check the current Discourse documentation and rehearse each task with fictional 
 - [ ] **R13 - Run a membership organisation on Discourse.**
 - [ ] **R14 - Back up a self-hosted Discourse to Amazon S3 and test a restore.**
 - [ ] **R15 - Expand the written guides for new forum administrators.**
+
+### Getting ready to invite members
+
+- [ ] **R16 - Plan the first day of a new forum.**
+- [ ] **R17 - Give members a clear way to report a problem.**
+- [ ] **R18 - Replace the default branding and welcome text.**
+- [ ] **R19 - Invite one member and follow their first visit.**
+- [ ] **R20 - Give the first members something to reply to.**
+- [ ] **R21 - Schedule an announcement.**
+
+### Helping members use the forum
+
+- [ ] **R22 - Follow a category without getting every reply.**
+- [ ] **R23 - Reduce email without missing direct replies.**
+- [ ] **R24 - Put a forum on a phone's home screen.**
+- [ ] **R25 - Find a previous answer and return to it later.**
+- [ ] **R26 - Reply with a quotation and a useful link preview.**
+- [ ] **R27 - Reply by email without publishing a signature.**
+- [ ] **R28 - Add a link to message the right team.**
+- [ ] **R29 - Choose a meeting time across time zones.**
+
+### Managing discussions
+
+- [ ] **R30 - Tidy up duplicate tags.**
+- [ ] **R31 - Reorganise several topics together.**
+- [ ] **R32 - Slow down a heated discussion.**
+- [ ] **R33 - Check how a flagged post reaches moderators.**
+- [ ] **R34 - Track work on a category board.**
+
+### Running the service
+
+- [ ] **R35 - Decide whether a feature needs a plugin.**
+- [ ] **R36 - Diagnose an upload size error.**
+- [ ] **R37 - Investigate a sudden rise in bounced email.**
+- [ ] **R38 - Preserve old topic links when changing domain.**
+- [ ] **R39 - Count active group members without exporting addresses.**
+- [ ] **R40 - Hand over a newly installed forum.**
