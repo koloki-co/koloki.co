@@ -262,6 +262,7 @@ h1, h2, h3 { text-wrap: balance; }
   border-color: var(--cyan);
   box-shadow: 0 4px 18px rgba(56, 168, 194, 0.18);
 }
+.oss-card-media img { display: block; width: 100%; height: auto; }
 .oss-card-body { padding: 24px; display: flex; flex: 1; flex-direction: column; gap: 12px; }
 .oss-card-title {
   font-family: var(--body);
