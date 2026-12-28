@@ -1,16 +1,17 @@
 {# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
    SPDX-License-Identifier: MIT #}
 <div class="md-copyright pd-footer">
-  <a class="pd-footer__logo" href="https://koloki.co/">
-    <img class="pd-footer__logo-light" src="{{ 'assets/koloki-logo.svg' | url }}" width="132" height="74" alt="Koloki home">
-    <img class="pd-footer__logo-dark" src="{{ 'assets/koloki-logo-dark.svg' | url }}" width="132" height="74" alt="Koloki home">
+  <a class="pd-footer__logo" href="/">
+    <img class="pd-footer__logo-light" src="{{ 'assets/koloki-logo.svg' | url }}" width="132" height="68" alt="Koloki home">
+    <img class="pd-footer__logo-dark" src="{{ 'assets/koloki-logo-dark.svg' | url }}" width="132" height="68" alt="Koloki home">
   </a>
   <div>
-    <p>A free documentation service from <a href="https://koloki.co/">Koloki Ltd</a>.</p>
+    <p><a href="{{ config.extra.homepage }}">{{ config.site_name }}</a> is a free guide from <a href="/">Koloki Ltd</a>.</p>
     <nav class="pd-footer__links" aria-label="Koloki">
-      <a href="https://koloki.co/about/">About Koloki</a>
+      {% include "partials/contact-help.html" %}
+      <a href="/discourse-hosting/">Managed hosting</a>
+      <a href="/#about">About Koloki</a>
       <a href="https://dsc.koloki.co/">Discourse CLI (dsc)</a>
-      <a href="https://koloki.co/contact/">Contact Koloki</a>
     </nav>
     {% if page.meta and page.meta.git_site_revision_date_localized %}
       <p>Site last edited: {{ page.meta.git_site_revision_date_localized }}</p>

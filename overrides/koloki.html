@@ -1,0 +1,38 @@
+{# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+   SPDX-License-Identifier: MIT #}
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.meta.title | e }}</title>
+    <meta name="description" content="{{ page.meta.description | e }}">
+    <link rel="canonical" href="{{ page.canonical_url }}">
+    <link rel="icon" href="/assets/koloki-favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/stylesheets/koloki.css">
+    <script defer src="/javascripts/koloki.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="site-nav" aria-label="Koloki">
+      <a href="/#top">Home</a>
+      <a href="{{ config.extra.homepage }}">{{ config.site_name }}</a>
+      <button type="button" aria-expanded="false" aria-controls="koloki-links" hidden>
+        Menu <span aria-hidden="true">{% include ".icons/lucide/chevron-down.svg" %}</span>
+      </button>
+      <ul class="nav-list" id="koloki-links">
+        <li><a href="/#consultancy">Consultancy</a></li>
+        <li><a href="/discourse-hosting/"{% if page.url == "discourse-hosting/" %} aria-current="page"{% endif %}>Hosting</a></li>
+        <li><a href="/#opensource">Open source</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#testimonials">Testimonials</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+    {{ page.content | safe }}
+    <footer class="site-footer">
+      <a href="/"><img class="footer-logo" src="/assets/koloki-logo.svg" width="503" height="258" alt="Koloki home" loading="lazy"></a>
+      <p>{% include "partials/contact-help.html" %}</p>
+    </footer>
+  </body>
+</html>

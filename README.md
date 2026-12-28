@@ -1,6 +1,6 @@
-# Practical Discourse
+# Koloki and Practical Discourse
 
-An independent guide to running a Discourse forum, maintained by Koloki Ltd. This is a local pilot, not a published site.
+Local preview of Koloki's consultancy and managed hosting site with Practical Discourse, its free, independent guide for forum administrators. The existing [koloki.co](https://koloki.co/) deployment remains live.
 
 ## Quick start
 
@@ -14,7 +14,12 @@ s/docs
 
 `s/docs` opens a local preview on the first free port in 8000–8030. Use `s/docs --no-open` to keep it in the terminal. Run `s/check-docs-nav` and `.venv/bin/zensical build --clean --strict` before sharing a draft.
 
-For reader testing, run `s/docs --no-open -a localhost:8017` and open the [walkthroughs on the local home page](http://localhost:8017/#walkthroughs-to-try-on-a-test-forum). Use a disposable Discourse forum with a test administrator and an ordinary test member, not a live community.
+For a fixed preview address, run `s/docs --no-open -a localhost:8017`. Try both routes:
+
+1. Start on the [Koloki homepage](http://localhost:8017/), find the [hosting offer](http://localhost:8017/discourse-hosting/) and check the enquiry link.
+2. Open [Practical Discourse](http://localhost:8017/practical-discourse/) and [choose a walkthrough](http://localhost:8017/practical-discourse/#walkthroughs-to-try-on-a-test-forum). Use a disposable Discourse forum with a test administrator and ordinary test members. **Your forum** saves the address in that browser.
+
+The preview expects the site at the root of the host. `site_url` sets the intended canonical URLs and sitemap. There is no publication workflow here. See the [migration checks and source inventory](spec/koloki-migration.md) before planning a move.
 
 ## Verify the private-category recipe
 
@@ -30,18 +35,18 @@ This requires the pinned Discourse Docker image already present on Marcus's work
 
 ## Contributing
 
-Start with the [reader's home page](docs/index.md), the [roadmap](roadmap.md) and the [recipe standard](spec/recipe-standard.md). Use original examples and test them on a disposable forum. Do not copy client material or Meta articles into the repo.
+Start with the [guide introduction](docs/practical-discourse.md), the [roadmap](roadmap.md) and the [recipe standard](spec/recipe-standard.md). Use original examples and test them on a disposable forum. Do not copy private forum content, client material or Meta articles into guides.
 
 For agent-led walkthroughs, use Koloki's [Discourse CLI (`dsc`)](https://dsc.koloki.co/) for version and admin/API checks, and `s/demo` for browser inspection and screenshot capture on [Koloki Demo](https://demo.koloki.co/). See the [Demo authoring workflow](spec/demo-authoring.md) for setup, access and evidence requirements. Neither tool is required to build the docs.
 
-The [roadmap](roadmap.md) includes the eventual merger with Koloki's consultancy site. There is no public launch or site migration in this pilot.
+Edit the [commercial homepage](docs/index.md) and [hosting page](docs/discourse-hosting.md) in `docs/`. Their HTML sections use a [shared template](overrides/koloki.html) and [Koloki stylesheet](docs/stylesheets/koloki.css). Keeping the sections in the source pages lets Zensical index them alongside the guides. Both layouts use the [help link](overrides/partials/contact-help.html).
 
 Zensical 0.1.5 is the only direct build dependency. It provides navigation, search and local preview from Markdown. The build uses the [official PyPI release](https://pypi.org/project/zensical/0.1.5/) and a hashed lock. Markdown remains portable if the generator changes. After reviewing an update in `requirements.in`, regenerate with `uv pip compile --generate-hashes --universal --python-version 3.13 --no-header requirements.in -o requirements.txt` and rerun the checks.
 
 The site follows [dsc](https://dsc.koloki.co/) for reading navigation, [clincalc](https://ohtf.github.io/clincalc/) for system, light and dark modes, and RCPCH's growth chart docs for Git-derived edit dates. The footer uses Koloki's approved light and dark SVGs from the designer repository. The header places the transparent Koloki mark on a teal background in both themes.
 
-After building the site, run `.venv/bin/python -B -m unittest discover -s tests` to check **Your forum** with the [local Playwright setup](spec/demo-authoring.md#tools). These tests serve the built site locally and do not contact a Discourse instance.
+After building the site, run `.venv/bin/python -B -m unittest discover -s tests` with the [local Playwright setup](spec/demo-authoring.md#tools). These tests serve the built site locally and check navigation, internal links, search, theme switching and **Your forum** without contacting a Discourse instance.
 
 ## Licence
 
-Original writing is [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt); scripts and build configuration are [MIT](LICENSES/MIT.txt). Copyright Marcus Baw and Koloki Ltd. The [Koloki logo and favicon](LICENSES/LicenseRef-Koloki-Brand.txt) retain separate terms. Links to upstream material do not change its licence. This project is not affiliated with Discourse's publisher.
+Original guide and project documentation is [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt); scripts and build configuration are [MIT](LICENSES/MIT.txt). Copyright Marcus Baw and Koloki Ltd. The [Koloki marks](LICENSES/LicenseRef-Koloki-Brand.txt) and [imported commercial pages, styling, quotes, web fonts and imagery](LICENSES/LicenseRef-Koloki-Website.txt) retain separate terms. Confirm permissions before sharing the repository or publishing. This project is independent of Discourse's publisher.

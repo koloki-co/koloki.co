@@ -80,6 +80,13 @@
   margin-bottom: 0.35rem;
 }
 
+/* Leave space for Zensical's floating table of contents at the end of a page. */
+@media (max-width: 60em) {
+  .pd-footer {
+    padding-bottom: 2.5rem;
+  }
+}
+
 .pd-footer a:not(.pd-footer__logo) {
   text-decoration: underline;
   text-underline-offset: 0.18em;

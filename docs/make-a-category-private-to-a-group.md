@@ -1,3 +1,6 @@
+---
+description: Create a private Discourse category and test who can open its topics as a member, a non-member and a signed-out visitor.
+---
 # Make a category private to a group
 
 Create a category where members of a named group can read, reply and start topics. Other ordinary users should be unable to open the category or its topics, even if someone sends them a direct link.

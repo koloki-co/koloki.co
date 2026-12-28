@@ -1,8 +1,11 @@
+---
+description: Plan which Discourse groups can read, reply and start topics in each category before inviting members.
+---
 # Groups and categories
 
 **A group is a set of people. A category is a place for topics.** A category's permissions connect the two: they say what members of each group can do there.
 
-**Targets Discourse:** `2026.12.0-latest`. This draft explains the model; it isn't a walkthrough of the admin screens.
+This draft explains how to plan access before you open the admin screens.
 
 ## A Discourse group isn't a WhatsApp group
 
@@ -35,3 +38,5 @@ When you're ready to try this, follow [Make a category private to a group](make-
 ## Official reference
 
 - [Understanding groups and category permissions](https://meta.discourse.org/t/understanding-groups-and-category-permissions/87678)
+
+**Targets Discourse:** `2026.12.0-latest`.

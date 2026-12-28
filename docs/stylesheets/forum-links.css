@@ -179,6 +179,7 @@
   }
 
   .pd-forum summary {
+    box-sizing: border-box;
     justify-content: center;
     min-width: 2.2rem;
   }
@@ -191,5 +192,17 @@
 
   .pd-forum__icon {
     display: block;
+  }
+}
+
+/* Keep the full guide name between the menu and the three header controls. */
+@media (max-width: 23em) {
+  .md-header__inner {
+    padding-inline: 0;
+  }
+
+  .md-header__title {
+    font-size: 0.7rem;
+    margin-inline: 0;
   }
 }

@@ -1,10 +1,11 @@
+---
+description: Identify which Discourse AI settings, agents and language models a feature depends on and why it might not work.
+---
 # How Discourse AI fits together
 
 Discourse AI adds topic summaries, writing help, AI answers in search, a chatbot, spam detection and more. Its settings are spread over several admin pages, and a feature can look switched on without doing anything. This page explains the parts and how they connect, so you can tell what a setting does, follow older Meta threads, and work out why a feature isn't working.
 
-**Status:** Draft. The behaviour described here was observed through Discourse's admin API on Koloki Demo on 6 December 2026, build `2026.12.0-latest` (commit `567de4f`), and checked against the Discourse AI source. It has not yet been checked from a member's point of view.
-
-**Targets Discourse:** `2026.12.0-latest`.
+This draft covers the admin settings. We've checked the admin API on Koloki Demo and the Discourse AI source. We still need to check what members see.
 
 **Who this is for:** Forum administrators deciding which AI features to switch on. It does not cover setting up an account with an AI provider, or what providers charge.
 
@@ -87,3 +88,5 @@ Koloki's command-line tool, [dsc](https://dsc.koloki.co/), will report all of th
 - [New feature page and customizable prompts in Discourse AI](https://meta.discourse.org/t/new-feature-page-and-customizable-prompts-in-discourse-ai/376775)
 - [Renaming AI Persona to AI Agent](https://meta.discourse.org/t/renaming-ai-persona-ai-agent/368198)
 - [Setting up spam detection in your community](https://meta.discourse.org/t/setting-up-spam-detection-in-your-community/300427)
+
+**Targets Discourse:** `2026.12.0-latest`.

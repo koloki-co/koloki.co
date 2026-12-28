@@ -1,3 +1,6 @@
+---
+description: Give members prompts when they start a topic in a Discourse category. This draft includes checks for the member composer.
+---
 # Add a category topic template
 
 Give members a few prompts to answer when they start a topic. For example, a template in a **Repair help** category can ask what broke and what the member has already tried. The template fills in the composer; it doesn't make the prompts compulsory or rewrite existing topics.

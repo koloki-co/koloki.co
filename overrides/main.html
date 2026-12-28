@@ -1,6 +1,13 @@
 {# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
    SPDX-License-Identifier: MIT #}
 {% extends "base.html" %}
+{% block htmltitle %}
+  {% if page.title == config.site_name %}
+    <title>{{ config.site_name | e }} - a free guide from Koloki</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
 {% block header %}
   {{ super() }}
   <template id="pd-forum-control">

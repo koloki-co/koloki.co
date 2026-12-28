@@ -1,13 +1,13 @@
 # Agent instructions
 
-Practical Discourse is an independent, task-based guide for forum operators. The first version is a local preview, not a public service or a mirror of Discourse Meta.
+This repository previews Koloki's consultancy and hosting pages alongside Practical Discourse, a free, independent guide for forum operators. Keep the existing site and DNS unchanged. Read the [migration checks](spec/koloki-migration.md) before changing the commercial pages, URLs or publication settings.
 
 Read the [README](README.md), [recipe standard](spec/recipe-standard.md), [Demo authoring workflow](spec/demo-authoring.md), [roadmap](roadmap.md) and [house style](https://github.com/pacharanero/house-style) before editing.
 
 - Keep draft and verified recipes clearly distinct. Never infer a successful test from a build, screenshot or administrator's view alone.
 - Koloki Demo (`https://demo.koloki.co`, `dsc` alias `koloki-demo`) is authorised for tutorial admin operations. Use dedicated fictional fixtures and clean up changes; never use real member data, production credentials or client exports. Ask before touching another live forum. Cite official references rather than reproducing them.
 - Humans choose the tutorial and presentation. Once chosen, the agent researches, runs and verifies the walkthrough, captures and checks its own screenshots, writes the page and cleans up. Stop if the required access or safe rollback is missing.
-- Preview with `s/docs`. Before committing, run `s/check-docs-nav`, `.venv/bin/zensical build --clean --strict`, `.venv/bin/python -B -m unittest discover -s authoring -p '*_test.py'`, `reuse lint`, `zizmor --offline --strict-collection .` and `git diff --check`. CI repeats these checks and audits workflows with online checks enabled.
+- Preview with `s/docs`. Before committing, run `s/check-docs-nav`, `.venv/bin/zensical build --clean --strict`, `.venv/bin/python -B -m unittest discover -s authoring -p '*_test.py'`, `reuse lint`, `zizmor --offline --strict-collection .` and `git diff --check`. CI repeats these checks and audits workflows with online checks enabled. For site changes also run `.venv/bin/python -B -m unittest discover -s tests` against the built site locally.
 - Commit validated changes locally to `main`. Ask before creating a remote, pushing, enabling Pages or contacting people. Use Solo branch protection when a remote is approved, and review the tier before deployment or opening contributions.
 
 ## Publicity

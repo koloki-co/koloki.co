@@ -1,3 +1,6 @@
+---
+description: Pin a welcome topic in one Discourse category, check where it appears for a new member and remove the pin.
+---
 # Pin a welcome topic
 
 Give new members a place to start. A category pin puts your welcome topic at the top of that category without pinning it across the whole forum.

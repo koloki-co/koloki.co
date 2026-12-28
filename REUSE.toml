@@ -16,3 +16,14 @@ SPDX-License-Identifier = "MIT"
 path = ["docs/assets/koloki-logo.svg", "docs/assets/koloki-logo-dark.svg", "docs/assets/koloki-favicon.svg"]
 SPDX-FileCopyrightText = "2026 Koloki Ltd"
 SPDX-License-Identifier = "LicenseRef-Koloki-Brand"
+
+[[annotations]]
+path = ["docs/index.md", "docs/discourse-hosting.md"]
+precedence = "override"
+SPDX-FileCopyrightText = "Koloki Ltd and the respective testimonial authors"
+SPDX-License-Identifier = "LicenseRef-Koloki-Website"
+
+[[annotations]]
+path = ["docs/assets/fonts/*.woff", "docs/assets/media/*"]
+SPDX-FileCopyrightText = "Respective rights holders of the koloki.co website assets"
+SPDX-License-Identifier = "LicenseRef-Koloki-Website"

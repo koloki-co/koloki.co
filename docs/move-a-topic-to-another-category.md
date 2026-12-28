@@ -1,3 +1,6 @@
+---
+description: Move an entire Discourse discussion to another category and check that its replies, links and audience are intact.
+---
 # Move a topic to another category
 
 Move a discussion that started in the wrong place without splitting its replies into a second topic. This exercise moves a fictional topic between two categories with the same access rules.
