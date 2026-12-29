@@ -1,6 +1,6 @@
 # Koloki and Practical Discourse
 
-Local preview of Koloki's consultancy and managed hosting site with Practical Discourse, its free, independent guide for forum administrators. The existing [koloki.co](https://koloki.co/) deployment remains live.
+Koloki's consultancy and managed hosting site with Practical Discourse, its free, independent guide for forum administrators. The combined site uses one Zensical build. The existing [koloki.co](https://koloki.co/) deployment stays live until the first approved release.
 
 ## Quick start
 
@@ -19,7 +19,7 @@ For a fixed preview address, run `s/docs --no-open -a localhost:8017`. Try both 
 1. Start on the [Koloki homepage](http://localhost:8017/), find the [hosting offer](http://localhost:8017/discourse-hosting/) and check the enquiry link.
 2. Open [Practical Discourse](http://localhost:8017/practical-discourse/) and [choose a walkthrough](http://localhost:8017/practical-discourse/#walkthroughs-to-try-on-a-test-forum). Use a disposable Discourse forum with a test administrator and ordinary test members. **Your forum** saves the address in that browser.
 
-The preview expects the site at the root of the host. `site_url` sets the intended canonical URLs and sitemap. There is no publication workflow here. See the [migration checks and source inventory](spec/koloki-migration.md) before planning a move.
+The preview expects the site at the root of the host. `site_url` sets the canonical URLs and sitemap. The [Pages workflow](.github/workflows/pages.yml) publishes only `site/` when a maintainer manually runs **Publish Koloki** on `main` in `koloki-co/koloki.co-website`. A push alone does not deploy the combined site. See the [migration checks and rollback instructions](spec/koloki-migration.md) before the first release.
 
 ## Verify the private-category recipe
 

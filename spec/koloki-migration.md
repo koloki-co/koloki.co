@@ -1,6 +1,14 @@
 # Koloki migration checks
 
-The combined site is for local review. The live Koloki site remains the source of commercial changes until Koloki agrees a handover. Keep the current deployment, domain settings and DNS in place.
+Koloki chose the combined site for `koloki.co` on 29 December 2026. Use the existing public `koloki-co/koloki.co-website` repository and its GitHub Pages environment for the handover. Publication needs separate approval. The current site stays live until the first successful deployment. No DNS change is expected.
+
+## Repository handover
+
+The local merge joins the Practical Discourse history to all 14 commits of the original website through `cf800b39e028bc043594f8eac617d5eaaa926386`. The commercial pages were already in the Zensical preview. The merge keeps that layout, carries the domain file into `docs/CNAME` and replaces the old workflow that uploaded the whole checkout. Use `s/docs` in place of the old `s/up` preview script. There is no second copy of the static pages to maintain.
+
+The website's `main` and the last successful Pages run both pointed to `cf800b3` on 29 December. Pages used GitHub Actions with HTTPS enforced for `koloki.co` and the `github-pages` environment restricted to `main`. Check these again before handover. Keep the old checkout and any untracked planning notes intact.
+
+The destination is public. Check **every outgoing commit**, including commit messages, for restricted sources and local notes. Keep the original history locally. Prepare the public branch from a separate copy with private references removed, and verify that the website tip is still an ancestor. If the upstream site has changed, reconcile its changes before proceeding. Never force-push the merged history.
 
 ## Source and URLs
 
@@ -18,8 +26,12 @@ The commercial pages share a template without the documentation sidebar. A phone
 
 ## Before publication
 
-1. Test both [preview routes](../README.md#quick-start) on phones and desktop. Ask a first-time administrator to plan access and check a private category without coaching. Review readiness at about 15-25 verified guides. Keep drafts out of the public build, sitemap and search until reviewed. The local preview includes them for testing.
+1. Test both [preview routes](../README.md#quick-start) on phones and desktop. Ask a first-time administrator to plan access and check a private category without coaching. Koloki chose to proceed before the earlier estimate of 15-25 verified guides. Review the pages marked as drafts before release. The workflow builds every page in `docs/`, including its search and sitemap entries.
 2. Compare any later commercial changes with the imported version. Confirm the £5,000 plus VAT annual price, capacity limits, hosting location, single sign-on, backup retention, exclusions and response times against the service agreement. Confirm permission for the copy, styling, fonts, quotes, portraits and logos before any repository or site publication.
-3. Agree the owning repository and deployment with Koloki. Check for other published links, including old asset URLs, and test any necessary redirects. The two live page paths above need no redirect. Build at the origin root, check canonical URLs and the sitemap against the intended public pages and run the [local checks](../agent-instructions.md). Publish only the reviewed contents of `site/`. Exclude authoring files, private notes, the roadmap and forum sources.
-4. Before an approved switch, record the current deployment revision, Pages custom-domain settings and DNS values. Keep a copy of the last working public files. Check whether the existing host can serve the new build without DNS changes. Get explicit approval for deployment and any domain changes.
-5. After switching, check HTTPS, both commercial pages and anchors, the enquiry links, guide search and an existing walkthrough from outside the deployment. If a check fails, restore the saved deployment and any changed domain settings or DNS records, then check both original pages again. Retain the old deployment until Koloki accepts the result.
+3. Run the [local checks](../agent-instructions.md) on the public candidate. Confirm both public paths, links, canonical URLs and sitemap. Check for old asset links requiring redirects. Review production branch protection with Koloki: `main` was unprotected at inspection. After approval, open a PR against the existing website and retain the merge history when accepting it. The new workflow has no push trigger.
+4. Record the last working revision and Pages settings. Keep a copy of its public files. Once CI passes and publication is approved, run **Publish Koloki** on `main`. The workflow tests the generated pages and uploads only `site/`. Leave the custom domain and DNS in place.
+5. Check HTTPS, both commercial pages and anchors, the enquiry links, guide search and a walkthrough from outside the deployment. Retain the old site until Koloki accepts the result.
+
+## Rollback
+
+If the build fails before deployment, leave the running site in place. For a failure after deployment, use the saved revision to prepare a recovery PR. Keep the manual workflow and replace its build and test steps with a clean staging step that copies just `index.html`, `discourse-hosting/index.html`, `styles.css`, `assets/` and `CNAME` from that revision into `site/`, preserving the paths. Check the staged pages and their assets, then deploy that artefact from `main` and verify both live URLs. Do not rerun the original workflow that published the repository root.

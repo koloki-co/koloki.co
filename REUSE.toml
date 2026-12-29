@@ -8,7 +8,7 @@ SPDX-FileCopyrightText = "2026 Marcus Baw and Koloki Ltd"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 [[annotations]]
-path = ["LICENSE", "requirements.txt", "authoring/requirements.txt"]
+path = ["LICENSE", "requirements.txt", "authoring/requirements.txt", "docs/CNAME"]
 SPDX-FileCopyrightText = "2026 Marcus Baw and Koloki Ltd"
 SPDX-License-Identifier = "MIT"
 

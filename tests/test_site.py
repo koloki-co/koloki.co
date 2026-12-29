@@ -20,6 +20,11 @@ class CombinedSiteTest(SiteTest):
         "/how-discourse-ai-fits-together/",
     }
 
+    def test_pages_output(self):
+        self.assertEqual((self.site / "CNAME").read_text().strip(), "koloki.co")
+        for name in (".private", ".github", "authoring", "roadmap.md", "spec", "tests"):
+            self.assertFalse((self.site / name).exists(), name)
+
     def test_built_pages_and_local_destinations(self):
         paths = {
             "/" + f.relative_to(self.site).as_posix().removesuffix("index.html")
