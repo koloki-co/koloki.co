@@ -64,7 +64,10 @@
       const link = current || document.createElement('a');
       link.href = target.href;
       link.className = 'pd-forum-link';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
       link.referrerPolicy = 'no-referrer';
+      link.title = 'Opens in a new tab';
       link.setAttribute('aria-label', `${path} on your forum`);
       if (!current) {
         marker.replaceWith(link);

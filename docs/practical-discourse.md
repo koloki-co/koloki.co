@@ -15,7 +15,7 @@ First, learn how [groups and categories](groups-and-categories.md) fit together.
 
 ## Walkthroughs to try on a test forum
 
-Set **Your forum** in the header (the link icon on mobile) to open marked links directly on your site. Until you set it, the guides show forum paths you can copy.
+Set **Your forum** in the header (the link icon on mobile). Links to your forum open in a new tab so you can keep your place in the walkthrough. Until you set it, the guides show forum paths you can copy.
 
 - [Make a category private to a group](make-a-category-private-to-a-group.md) and check that people outside the group can't open it.
 - [Pin a welcome topic](pin-a-welcome-topic.md) so new members know where to begin.
