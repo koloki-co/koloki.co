@@ -12,9 +12,9 @@ For example, start **Welcome to the repair café** in **General** and use **Site
 ## Change the topic's category
 
 1. As the administrator, open the topic and select the pencil beside its title. The pencil on the first post edits the post body instead.
-2. Use the category picker in the title editor to select the destination. Leave the title unchanged and save.
+2. Use the category picker in the title editor to select the destination. Leave the title unchanged and select the tick to save.
 
-    ![The title editor with Site Feedback selected in the category picker beneath the unchanged title.](assets/walkthroughs/move-topic-category-picker.png){ .pd-screenshot }
+    ![Site Feedback selected beneath the unchanged title, with the tick to save below the category picker.](assets/walkthroughs/move-topic-category-picker.png){ .pd-screenshot }
 
 ## Check that the whole topic moved
 
