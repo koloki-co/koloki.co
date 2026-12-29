@@ -19,7 +19,7 @@ This draft covers the admin settings. We've checked the admin API on Koloki Demo
 
 ### Agents used to be called personas
 
-Discourse called agents "personas" from November 2023 until 10 March 2026, when it renamed them in [pull request 38319](https://github.com/discourse/discourse/pull/38319). Meta threads, guides and plugin notes written before then say "persona" or "AI persona". Read it as "agent": it is the same thing. Old admin links to `/admin/plugins/discourse-ai/ai-personas` now redirect to the agents page.
+Discourse called agents "personas" from November 2023 until 10 March 2026, when it [renamed them](https://github.com/discourse/discourse/pull/38319). Meta threads, guides and plugin notes written before then say "persona" or "AI persona". Read it as "agent": it is the same thing. Old admin links to `/admin/plugins/discourse-ai/ai-personas` now redirect to the agents page.
 
 ## What a feature needs to work
 
