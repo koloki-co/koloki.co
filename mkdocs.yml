@@ -1,0 +1,64 @@
+# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+# SPDX-License-Identifier: MIT
+site_name: Practical Discourse
+site_url: https://koloki.co/
+site_description: An independent guide to running a Discourse forum.
+site_author: Koloki Ltd
+copyright: Copyright &copy; 2026 Marcus Baw and Koloki Ltd. Original guide text licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+extra:
+  homepage: /practical-discourse/
+theme:
+  variant: modern
+  language: en
+  font: false
+  custom_dir: overrides
+  logo: assets/koloki-favicon.svg
+  favicon: assets/koloki-favicon.svg
+  features:
+    - navigation.tabs
+    - navigation.footer
+    - toc.follow
+  palette:
+    - media: '(prefers-color-scheme)'
+      toggle:
+        icon: material/brightness-auto
+        name: Switch to light mode
+    - media: '(prefers-color-scheme: light)'
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: '(prefers-color-scheme: dark)'
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Use system colour preference
+extra_css:
+  - stylesheets/extra.css
+  - stylesheets/forum-links.css
+extra_javascript:
+  - javascripts/forum-links.js
+plugins:
+  - search
+  - git-revision-date-localized:
+      type: iso_date
+nav:
+  - Koloki home: index.md
+  - Getting started:
+      - Practical Discourse: practical-discourse.md
+      - Groups and categories: groups-and-categories.md
+      - Make a category private to a group: make-a-category-private-to-a-group.md
+  - Running Discourse:
+      - Add a category topic template: add-a-category-topic-template.md
+      - Set up Discourse Live for meetings: set-up-discourse-live-for-meetings.md
+      - How Discourse AI fits together: how-discourse-ai-fits-together.md
+  - Community management:
+      - Pin a welcome topic: pin-a-welcome-topic.md
+      - Move a topic to another category: move-a-topic-to-another-category.md
+  - Open source: /#opensource
+  - Hosting and consultancy: discourse-hosting.md
+  - About: /#about

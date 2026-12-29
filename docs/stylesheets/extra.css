@@ -1,0 +1,99 @@
+/* SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+   SPDX-License-Identifier: MIT */
+
+/* Use darker brand colours for links on light surfaces, lighter ones on dark. */
+[data-md-color-scheme="default"] {
+  --pd-header-background: #e2f2f3;
+  --pd-screenshot-border: #73898d;
+  --pd-screenshot-mat: #f1f6f6;
+  --md-primary-fg-color: #f4f9f9;
+  --md-primary-bg-color: #334a4f;
+  --md-accent-fg-color: #066b7d;
+  --md-accent-fg-color--transparent: #38a8c225;
+  --md-typeset-a-color: #096478;
+}
+
+[data-md-color-scheme="slate"] {
+  --pd-header-background: #19363b;
+  --pd-screenshot-border: #799498;
+  --pd-screenshot-mat: #223438;
+  --md-hue: 194;
+  --md-primary-fg-color: #19262a;
+  --md-primary-bg-color: #e2eeef;
+  --md-accent-fg-color: #82ddd7;
+  --md-accent-fg-color--transparent: #42b7b129;
+  --md-typeset-a-color: #86d8e8;
+}
+
+.md-header {
+  background-color: var(--pd-header-background);
+}
+
+.pd-concept-diagram {
+  color-scheme: light;
+}
+
+[data-md-color-scheme="slate"] .pd-concept-diagram {
+  color-scheme: dark;
+}
+
+.md-typeset img.pd-screenshot {
+  background-color: var(--pd-screenshot-mat);
+  border: 1px solid var(--pd-screenshot-border);
+  border-radius: 0.3rem;
+  box-sizing: border-box;
+  display: block;
+  height: auto;
+  max-width: 100%;
+  padding: 0.35rem;
+}
+
+.pd-footer {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1rem;
+}
+
+.pd-footer__logo {
+  display: block;
+  line-height: 0;
+}
+
+.pd-footer__logo-dark,
+[data-md-color-scheme="slate"] .pd-footer__logo-light {
+  display: none;
+}
+
+[data-md-color-scheme="slate"] .pd-footer__logo-dark {
+  display: inline-block;
+}
+
+.pd-footer p {
+  margin: 0 0 0.35rem;
+}
+
+.pd-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.9rem;
+  margin-bottom: 0.35rem;
+}
+
+/* Leave space for Zensical's floating table of contents at the end of a page. */
+@media (max-width: 60em) {
+  .pd-footer {
+    padding-bottom: 2.5rem;
+  }
+}
+
+.pd-footer a:not(.pd-footer__logo) {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+.pd-footer a:focus-visible,
+.md-header :focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}

@@ -1,0 +1,3 @@
+Copyright 2026 Koloki Ltd. All rights reserved.
+
+The Koloki logo and favicon are included by permission for use with Practical Discourse. Their inclusion does not grant a licence to reuse or modify the marks elsewhere. The documentation and software licences do not apply to these assets.

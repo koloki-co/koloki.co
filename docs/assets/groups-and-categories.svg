@@ -1,0 +1,42 @@
+<!-- SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+     SPDX-License-Identifier: CC-BY-SA-4.0 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="252" viewBox="0 0 420 252" role="img" aria-labelledby="title description" font-family="system-ui, sans-serif">
+  <title id="title">Groups and categories in Discourse</title>
+  <desc id="description">The Organisers group contains people. Category permissions let them see, reply to and create topics in Event planning, a separate category that contains topics.</desc>
+  <style>
+    svg {
+      --group-fill: #e2f2f3;
+      --group-stroke: #33716f;
+      --category-fill: #e5f2f8;
+      --category-stroke: #426e85;
+      --entity-text: #16353b;
+      --permission-text: #334a4f;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --group-fill: #173a39;
+        --group-stroke: #72c4bf;
+        --category-fill: #193643;
+        --category-stroke: #91c5de;
+        --entity-text: #edf8fa;
+        --permission-text: #c3dddd;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="418" height="76" rx="6" fill="var(--group-fill)" stroke="var(--group-stroke)" stroke-width="2"/>
+  <rect x="1" y="175" width="418" height="76" rx="6" fill="var(--category-fill)" stroke="var(--category-stroke)" stroke-width="2"/>
+
+  <g fill="var(--entity-text)">
+    <text x="19" y="32" font-size="24"><tspan font-weight="700">Group:</tspan> Organisers</text>
+    <text x="19" y="59" font-size="20">Contains people</text>
+    <text x="19" y="206" font-size="24"><tspan font-weight="700">Category:</tspan> Event planning</text>
+    <text x="19" y="233" font-size="20">Contains topics</text>
+  </g>
+
+  <path d="M28 78V165m-6-7 6 7 6-7" fill="none" stroke="var(--permission-text)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="var(--permission-text)" font-size="20">
+    <text x="50" y="119" font-weight="700">Category permissions</text>
+    <text x="50" y="145">See, Reply, Create</text>
+  </g>
+</svg>

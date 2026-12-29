@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+# SPDX-License-Identifier: MIT
+# Rehearse the recipe on a fresh, loopback-only Discourse lab. Start in README.md.
+set -euo pipefail
+cd "$(git rev-parse --show-toplevel)"
+
+if [[ ! -x .venv/bin/python ]] || ! .venv/bin/python -c 'import playwright' 2>/dev/null; then
+    echo 'Create the README venv and install the authoring dependencies and Chromium first.' >&2
+    exit 1
+fi
+if [[ ! -S /var/run/docker.sock ]] || ! command -v docker >/dev/null; then
+    echo 'This rehearsal needs local Docker at /var/run/docker.sock.' >&2
+    exit 1
+fi
+
+exec .venv/bin/python -B -m authoring.private_category "$@"

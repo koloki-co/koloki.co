@@ -1,53 +1,49 @@
-# Deploys the Koloki static website to GitHub Pages.
-#
-# Method: artifact-based deploy (actions/upload-pages-artifact +
-# actions/deploy-pages). The built site is handed directly to GitHub Pages;
-# no gh-pages branch is created.
-#
-# Repository prerequisite: Settings -> Pages -> Source must be set to
-# "GitHub Actions". This workflow configures and deploys the site from main.
+# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+# SPDX-License-Identifier: MIT
+name: Publish Koloki
 
-name: pages
-
+# A maintainer publishes the tested site separately from merging a PR.
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - "**/*.html"
-      - "**/*.css"
-      - "**/*.js"
-      - "**/*.svg"
-      - "CNAME"
-      - ".nojekyll"
-      - ".github/workflows/pages.yml"
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
+    # The ID stays with koloki-co/koloki.co through a rename and excludes forks.
+    if: github.repository_owner == 'koloki-co' && github.repository_id == '1303800653' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
-      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          path: .
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - run: python -m pip install --require-hashes -r requirements.txt -r authoring/requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: s/check-docs-nav
+      - run: zensical build --clean --strict
+      - run: python -B -m unittest discover -s tests
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
 
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

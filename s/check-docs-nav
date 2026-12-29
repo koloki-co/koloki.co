@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+# SPDX-License-Identifier: MIT
+# Catch Markdown pages missing from mkdocs.yml navigation and stale nav links.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+exec python3 - "$@" <<'PY'
+import re
+from collections import Counter
+from pathlib import Path
+
+config = Path("mkdocs.yml").read_text(encoding="utf-8")
+nav = re.search(r"^nav:\s*\n((?:[ \t]+[^\n]*\n|\n)*)", config, re.M)
+if not nav:
+    raise SystemExit("mkdocs.yml has no explicit nav.")
+
+# Use one unquoted, slug-case Markdown path per nav entry.
+paths = Counter(re.findall(r":\s+([\w./-]+\.md)\s*$", nav[1], re.M))
+pages = {path.relative_to("docs").as_posix() for path in Path("docs").rglob("*.md")}
+errors = [f"Missing from nav: {path}" for path in sorted(pages - paths.keys())]
+errors += [f"Missing from docs/: {path}" for path in sorted(paths.keys() - pages)]
+errors += [f"Duplicate nav entry: {path}" for path, count in sorted(paths.items()) if count > 1]
+if errors:
+    raise SystemExit("\n".join(errors))
+print(f"Navigation covers all {len(pages)} Markdown pages.")
+PY

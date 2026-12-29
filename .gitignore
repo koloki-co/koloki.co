@@ -1,6 +1,16 @@
-.playwright-mcp/
-canva-*.png
-koloki-*.png
-repro-*.png
-logo-check.png
-_canva-assets/
+# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+# SPDX-License-Identifier: MIT
+/.venv/
+/site/
+/.cache/
+__pycache__/
+
+# Local-only material and disposable agent/browser output
+/.private/
+/.claude/
+/.playwright-mcp/
+/.playwright/
+/.impeccable/
+/playwright-report/
+/blob-report/
+/test-results/

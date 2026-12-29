@@ -1,0 +1,9 @@
+# Recipe standard
+
+Write one page for one outcome. Start with the reader's goal, the required role and hosting scope. Put **Targets Discourse** near the end. Keep the exact build, commit, verification date and relevant settings or UI variants in the authoring evidence, not in a reader-facing status section. Make draft guidance and untested variants clear where they affect the reader.
+
+Before the steps, tell the reader what to prepare and when to stop. After the steps, give a check that proves the result rather than showing that a setting saved. For a permissions change, test an ordinary member and non-member separately; on a public forum, test an anonymous visitor too. Keep rollback explicit and avoid steps that could expose sensitive content again.
+
+Write original instructions and link official references. Capture screenshots from the actual UI with fictional data. Add `{ .pd-screenshot }` after each Markdown screenshot to frame it, and write alt text that states what it helps the reader find. A screenshot illustrates a step but does not prove its outcome. Date changes to the prose separately from changes to the verification status. After a relevant Discourse release, replay the affected steps or label the page **Needs recheck**. Follow the [Demo authoring workflow](demo-authoring.md).
+
+For a page readers should open on their own forum, write `<code data-forum-path>/g</code>`. The path stays copyable until the reader sets **Your forum**. The browser then turns it into a link that opens in a new tab, keeping the walkthrough open at the same step. Use ordinary Markdown links for documentation, Discourse Meta and other fixed destinations. Don't put `{{ baseurl }}` in a Markdown link: the reader sets this preference in the browser. Use a separate marker for any future preference rather than expanding arbitrary template expressions in page content.

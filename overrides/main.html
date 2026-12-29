@@ -1,0 +1,35 @@
+{# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+   SPDX-License-Identifier: MIT #}
+{% extends "base.html" %}
+{% block htmltitle %}
+  {% if page.title == config.site_name %}
+    <title>{{ config.site_name | e }} - a free guide from Koloki</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}
+{% block header %}
+  {{ super() }}
+  <template id="pd-forum-control">
+    <details class="pd-forum">
+      <summary>
+        <span class="pd-forum__label">Your forum</span>
+        <span class="pd-forum__host" hidden></span>
+        <span class="pd-forum__icon" aria-hidden="true">{% include ".icons/lucide/link-2.svg" %}</span>
+        <span class="pd-forum__check" aria-hidden="true" hidden>{% include ".icons/lucide/check.svg" %}</span>
+        <span class="pd-forum__chevron" aria-hidden="true">{% include ".icons/lucide/chevron-down.svg" %}</span>
+      </summary>
+      <form class="pd-forum__panel" novalidate>
+        <label for="pd-forum-url">Forum URL</label>
+        <p id="pd-forum-help">Links to your forum open in a new tab. Only this browser saves the URL.</p>
+        <input id="pd-forum-url" type="url" inputmode="url" autocapitalize="off" spellcheck="false" autocomplete="off"
+               placeholder="https://community.example.com" aria-describedby="pd-forum-help pd-forum-message">
+        <p id="pd-forum-message" role="status"></p>
+        <div class="pd-forum__actions">
+          <button type="submit">Save forum</button>
+          <button type="button" data-clear-forum hidden>Clear forum</button>
+        </div>
+      </form>
+    </details>
+  </template>
+{% endblock %}

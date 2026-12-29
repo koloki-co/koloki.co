@@ -1,0 +1,57 @@
+#!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Marcus Baw and Koloki Ltd
+# SPDX-License-Identifier: MIT
+# Serve the docs locally. Install the docs venv as described in README.md first.
+set -euo pipefail
+cd "$(dirname "${BASH_SOURCE[0]}")/.."
+
+if [[ ! -x .venv/bin/zensical ]]; then
+  echo 'Set up the preview first: python3.13 -m venv .venv && .venv/bin/python -m pip install --require-hashes -r requirements.txt' >&2
+  exit 1
+fi
+
+open=(--open)
+args=()
+has_address=false
+for arg in "$@"; do
+  case "$arg" in
+    --no-open) open=(); continue ;;
+    --open) continue ;;
+    -a|-a=*|--dev-addr|--dev-addr=*) has_address=true ;;
+  esac
+  args+=("$arg")
+done
+
+if ! "$has_address"; then
+  # Probe both loopback families before handing the port to Zensical.
+  port=$(.venv/bin/python - <<'PY'
+import errno
+import socket
+from contextlib import ExitStack
+
+for port in range(8000, 8031):
+    with ExitStack() as stack:
+        for family, host in [(socket.AF_INET, "127.0.0.1"), (socket.AF_INET6, "::1")]:
+            try:
+                sock = stack.enter_context(socket.socket(family))
+                sock.bind((host, port))
+            except OSError as exc:
+                if family == socket.AF_INET6 and exc.errno in (
+                    errno.EAFNOSUPPORT, errno.EPROTONOSUPPORT, errno.EADDRNOTAVAIL
+                ):
+                    continue
+                if exc.errno == errno.EADDRINUSE:
+                    break
+                raise
+        else:
+            print(port)
+            break
+else:
+    raise SystemExit("No free preview port in 8000–8030. Pass --dev-addr to choose another.")
+PY
+)
+  echo "Preview: http://localhost:$port/" >&2
+  args=(--dev-addr "localhost:$port" "${args[@]}")
+fi
+
+exec .venv/bin/zensical serve "${open[@]}" "${args[@]}"

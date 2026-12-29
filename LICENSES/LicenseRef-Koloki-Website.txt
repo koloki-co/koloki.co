@@ -1,0 +1,3 @@
+The commercial pages, their styling, testimonials, photographs, project artwork, client logos and web fonts came from the existing Koloki website. Copyright remains with Koloki Ltd and the respective rights holders.
+
+These materials are included for local review of the combined site. No permission to redistribute them or to use them on another site is granted here. The guide's Creative Commons licence and the software's MIT licence do not cover them. Confirm rights, including font embedding and permissions for quotes and images, before distributing this repository or deploying the site.
