@@ -62,7 +62,11 @@ def wait_for_site():
 @contextmanager
 def lab():
     env = {
-        "DISCOURSE_HOSTNAME": f"localhost:{PORT}",
+        # Discourse includes the hostname in its icon sprite path. A port in
+        # that path gives a 404 and leaves buttons blank in screenshots.
+        "DISCOURSE_HOSTNAME": "localhost",
+        "DISCOURSE_PORT": str(PORT),
+        "DISCOURSE_LOAD_MINI_PROFILER": "false",
         "DISCOURSE_DISABLE_EMAILS": "yes",
         "DISCOURSE_SKIP_EMAIL_SETUP": "1",
         "DISCOURSE_DEVELOPER_EMAILS": "pd-admin@example.invalid",

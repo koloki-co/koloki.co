@@ -17,6 +17,7 @@ class CombinedSiteTest(SiteTest):
         "/pin-a-welcome-topic/",
         "/move-a-topic-to-another-category/",
         "/add-a-category-topic-template/",
+        "/set-up-discourse-live-for-meetings/",
         "/how-discourse-ai-fits-together/",
     }
 
@@ -120,6 +121,7 @@ class CombinedSiteTest(SiteTest):
         page = self.site_page("/practical-discourse/", viewport={"width": 390, "height": 844})
         for width, query, title, path in [
             (390, "pin a welcome topic", "Pin a welcome topic", "/pin-a-welcome-topic/"),
+            (768, "Discourse Live", "Set up Discourse Live for meetings", "/set-up-discourse-live-for-meetings/"),
             (1440, "hosting", "Hosting and consultancy", "/discourse-hosting/"),
         ]:
             page.set_viewport_size({"width": width, "height": 844})

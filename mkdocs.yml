@@ -54,6 +54,7 @@ nav:
       - Make a category private to a group: make-a-category-private-to-a-group.md
   - Running Discourse:
       - Add a category topic template: add-a-category-topic-template.md
+      - Set up Discourse Live for meetings: set-up-discourse-live-for-meetings.md
       - How Discourse AI fits together: how-discourse-ai-fits-together.md
   - Community management:
       - Pin a welcome topic: pin-a-welcome-topic.md

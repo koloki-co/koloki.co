@@ -21,6 +21,7 @@ Set **Your forum** in the header (the link icon on mobile) to open marked links 
 - [Pin a welcome topic](pin-a-welcome-topic.md) so new members know where to begin.
 - [Add a category topic template](add-a-category-topic-template.md) to give members prompts for what to include in a new topic.
 - [Move a topic to another category](move-a-topic-to-another-category.md) without losing the discussion or changing who can read it.
+- [Set up Discourse Live for meetings](set-up-discourse-live-for-meetings.md) so quiet listeners stay connected and more than eight people can share video.
 
 ## As the guides grow
 
