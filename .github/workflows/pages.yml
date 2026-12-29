@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: MIT
 name: Publish Koloki
 
-# Merging the repositories and switching the live site are separate decisions.
+# A maintainer publishes the tested site separately from merging a PR.
 on:
   workflow_dispatch:
 
@@ -15,7 +15,8 @@ concurrency:
 
 jobs:
   build:
-    if: github.repository == 'koloki-co/koloki.co-website' && github.ref == 'refs/heads/main'
+    # The ID stays with koloki-co/koloki.co through a rename and excludes forks.
+    if: github.repository_owner == 'koloki-co' && github.repository_id == '1303800653' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

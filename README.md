@@ -1,6 +1,6 @@
 # Koloki and Practical Discourse
 
-Koloki's consultancy and managed hosting site with Practical Discourse, its free, independent guide for forum administrators. The combined site uses one Zensical build. The existing [koloki.co](https://koloki.co/) deployment stays live until the first approved release.
+[Koloki](https://koloki.co/) combines its consultancy and managed hosting pages with [Practical Discourse](https://koloki.co/practical-discourse/), a free, independent guide for forum administrators. Zensical builds the whole site.
 
 ## Quick start
 
@@ -19,7 +19,7 @@ For a fixed preview address, run `s/docs --no-open -a localhost:8017`. Try both 
 1. Start on the [Koloki homepage](http://localhost:8017/), find the [hosting offer](http://localhost:8017/discourse-hosting/) and check the enquiry link.
 2. Open [Practical Discourse](http://localhost:8017/practical-discourse/) and [choose a walkthrough](http://localhost:8017/practical-discourse/#walkthroughs-to-try-on-a-test-forum). Use a disposable Discourse forum with a test administrator and ordinary test members. **Your forum** saves the address in that browser.
 
-The preview expects the site at the root of the host. `site_url` sets the canonical URLs and sitemap. The [Pages workflow](.github/workflows/pages.yml) publishes only `site/` when a maintainer manually runs **Publish Koloki** on `main` in `koloki-co/koloki.co-website`. A push alone does not deploy the combined site. See the [migration checks and rollback instructions](spec/koloki-migration.md) before the first release.
+The preview expects the site at the root of the host. `site_url` sets the canonical URLs and sitemap. To publish an approved change, run [Publish Koloki](https://github.com/koloki-co/koloki.co/actions/workflows/pages.yml) on `main` after CI passes. The [workflow](.github/workflows/pages.yml) tests and uploads only `site/`. Merging a PR leaves the live site unchanged. See the [publication checks and rollback instructions](spec/koloki-migration.md).
 
 ## Verify the private-category recipe
 
