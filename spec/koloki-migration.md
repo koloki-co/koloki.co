@@ -8,7 +8,9 @@ The local merge joins the Practical Discourse history to all 14 commits of the o
 
 The website's `main` and the last successful Pages run both pointed to `cf800b3` on 29 December. Pages used GitHub Actions with HTTPS enforced for `koloki.co` and the `github-pages` environment restricted to `main`. Check these again before handover. Keep the old checkout and any untracked planning notes intact.
 
-The destination is public. Check **every outgoing commit**, including commit messages, for restricted sources and local notes. Keep the original history locally. Prepare the public branch from a separate copy with private references removed, and verify that the website tip is still an ancestor. If the upstream site has changed, reconcile its changes before proceeding. Never force-push the merged history.
+The destination is public. The original Practical Discourse `main` contains private research links in its history. Keep it local. Use `handover/koloki-site` for the first PR. This branch retains the guide backlog titles and omits private sources from the roadmap and commit messages. It preserves the original website commits. Carry any later edits across individually without merging the private branch back in.
+
+Before pushing, check **every outgoing commit**, including commit messages, for restricted sources and local notes. Verify that the website tip is still an ancestor. If the upstream site has changed, reconcile its changes before proceeding. Never force-push the merged history.
 
 ## Source and URLs
 
