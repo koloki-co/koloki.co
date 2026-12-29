@@ -55,4 +55,13 @@ Ask one person to mute their microphone and watch for more than 30 minutes witho
 
 To undo the changes, put back the values you noted, save each one and reopen the settings to check them.
 
+## If video breaks up in larger meetings
+
+If the picture freezes or the sound cuts out as more people switch on their cameras, try these two options:
+
+1. **During the meeting**, ask some people to turn off their cameras while they listen. They can switch them back on when they speak or have something to show.
+2. **For future meetings**, ask your Discourse administrator to [set up a LiveKit media server](https://github.com/discourse/discourse/blob/main/plugins/live/docs/livekit.md) for the room, or [contact Koloki for help](mailto:info@koloki.co). Each person sends their video to LiveKit once. The server forwards it to everyone watching, reducing the upload speed each person needs.
+
+LiveKit takes effect when the next call starts. The limit on how many people can share video at once still applies.
+
 **Targets Discourse:** `2026.12.0-latest`.
